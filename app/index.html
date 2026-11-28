@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="HomeLedger — a fully offline household budget site: track income and spending, set category budgets, save toward goals, and read monthly reports.">
+  <title>HomeLedger — Household Budget</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#/dashboard">
+        <span class="brand-mark" aria-hidden="true">&#9670;</span>
+        <span class="brand-text">HomeLedger</span>
+        <span class="brand-tag">Household Budget</span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="nav-link" href="#/dashboard">Dashboard</a>
+        <a class="nav-link" href="#/transactions">Transactions</a>
+        <a class="nav-link" href="#/budgets">Budgets</a>
+        <a class="nav-link" href="#/goals">Goals</a>
+        <a class="nav-link" href="#/reports">Reports</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="view" class="container" aria-live="polite"></main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>HomeLedger runs 100% offline. Your budget data is stored only in this browser — nothing is uploaded anywhere.</p>
+      <button type="button" id="reset-demo" class="btn btn-ghost">Reset demo data</button>
+    </div>
+  </footer>
+
+  <noscript>
+    <p class="noscript-note">HomeLedger needs JavaScript to track your budget. Please enable JavaScript and reload the page.</p>
+  </noscript>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
